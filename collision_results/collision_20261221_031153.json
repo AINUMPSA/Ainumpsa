@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-12-21T03:11:53.232107+00:00",
+  "input_file": "STEGANOGRAPHY_SUCCESS.txt",
+  "seed": 4012880695,
+  "system_entropy": 5.5775,
+  "proposals": [
+    {
+      "style_id": "sovereign_impasse_expressive",
+      "style_name": "Sovereign Impasso – Ekspresyjny",
+      "angle_deg": 60.42,
+      "radius": 0.462,
+      "type": "resonance",
+      "collision_strength": 0.755,
+      "ontological_tension": 0.3564,
+      "existence_d": 0.7002,
+      "anomaly_density": 0.7373,
+      "layer": 3,
+      "layer_label": "Strumień Woli",
+      "resonance_value": 0.75,
+      "color_hex": "#FFD700",
+      "source": "STEGANOGRAPHY_SUCCESS.txt"
+    },
+    {
+      "style_id": "sovereign_impasse_dark",
+      "style_name": "Sovereign Impasso – Ciemny / Dualistyczny",
+      "angle_deg": 240.42,
+      "radius": 0.532,
+      "type": "resonance",
+      "collision_strength": 0.755,
+      "ontological_tension": 0.3564,
+      "existence_d": 0.7002,
+      "anomaly_density": 0.7373,
+      "layer": 3,
+      "layer_label": "Strumień Woli",
+      "resonance_value": 0.75,
+      "color_hex": "#FFD700",
+      "source": "STEGANOGRAPHY_SUCCESS.txt"
+    },
+    {
+      "style_id": "collapse_to_attractor",
+      "style_name": "Kolaps Informacji do Atraktora 1>0",
+      "angle_deg": 15.42,
+      "radius": 0.032,
+      "type": "collapse",
+      "collision_strength": 0.755,
+      "ontological_tension": 0.3564,
+      "existence_d": 0.7002,
+      "anomaly_density": 0.7373,
+      "layer": 1,
+      "layer_label": "Rdzeń Intencji",
+      "resonance_value": 0.95,
+      "color_hex": "#FF8C00",
+      "source": "STEGANOGRAPHY_SUCCESS.txt"
+    }
+  ],
+  "status": "ok"
+}
