@@ -1,1 +1,1300 @@
-[]
+[
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_0400aa7a",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.727156",
+    "file_name": "AINUMPSA CRYSTALLINE 01.jpg",
+    "file_hash": "0400aa7a4cfa0decd8b6f40f540216025e3f0cd900a3005dfd1dc1730d0e572e",
+    "file_size": 2038366,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_089a9da2",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.963703",
+    "file_name": "K02G79.gif",
+    "file_hash": "089a9da27a60f371ebaa8a360fe2e3e3cc9c1d7b36bdd1d83c14cce681ff7a18",
+    "file_size": 2230868,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_08f501c3",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.682691",
+    "file_name": "AINUMPSA#PICTURE#002.jpg",
+    "file_hash": "08f501c300d73595e1509d177d7828afa7ed700c5677487b784cb7288e72a07f",
+    "file_size": 233503,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_0bce2aee",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.202210",
+    "file_name": "VideoCapture_20260802-110829.jpg",
+    "file_hash": "0bce2aee29ca396eb680ef1f7aef302c6e1287057465a3baa5bb646d4a6a1902",
+    "file_size": 239898,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_0d743d97",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.151762",
+    "file_name": "VideoCapture_20260802-110620.jpg",
+    "file_hash": "0d743d979b812c3d9ac64f424c2f067a4bd8e47d3afbed5cd5b741bb4c7bf793",
+    "file_size": 231218,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_0fb6a427",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.083129",
+    "file_name": "Photify_2026-04-04_063654.jpg",
+    "file_hash": "0fb6a4272b2655a94d28b7c4891c09aead38ad8fd154e55e4cf601501296843e",
+    "file_size": 220035,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_10f291dd",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.870344",
+    "file_name": "K02G10.gif",
+    "file_hash": "10f291dd08f024ae96b46aa9a9d7de940c78c688cf2a7768b894ac3c6ca73d85",
+    "file_size": 477604,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_148856ab",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.085143",
+    "file_name": "Photify_2026-04-04_063655.jpg",
+    "file_hash": "148856abc0862bfcfc734428e085ce0aacdd012541378c4f916c36d5f4abc648",
+    "file_size": 157096,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_155ad80c",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.001107",
+    "file_name": "MAKE ME 03.mp3",
+    "file_hash": "155ad80c377ee4df91278aedcbf8326847a7aa0a97cc6ea01f7332560783612f",
+    "file_size": 8842560,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_1d127d6f",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.808679",
+    "file_name": "K01G01.gif",
+    "file_hash": "1d127d6f560a9c6867941b3414d49c511bd7426e0d7958dd1e383575b5f3b790",
+    "file_size": 481463,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_1fce81f1",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.830203",
+    "file_name": "K01G28.gif",
+    "file_hash": "1fce81f1cad3a04657c22fba3c37761014ae0322872d5d1b83f756dd105ba3bb",
+    "file_size": 641895,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_2435af99",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.074158",
+    "file_name": "Photify_2026-04-04_063639.jpg",
+    "file_hash": "2435af999af2df4e8a6578c332199b50acc57666ac8b892f77f2764f200dc3ff",
+    "file_size": 275367,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_26736da6",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.719202",
+    "file_name": "fantom_map_20260730_080627.png",
+    "file_hash": "26736da6abff53f802f7cdac2dfe2005a909fe961e0d185b35f0e3dc700b9ae5",
+    "file_size": 245379,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_2866db26",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.855684",
+    "file_name": "K01G45.gif",
+    "file_hash": "2866db264a89ef70be7ace488052f120c87615afd21ef2759f27673c8ae429f7",
+    "file_size": 1912979,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_30151a0b",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.885377",
+    "file_name": "K02G20.gif",
+    "file_hash": "30151a0bbfae7dd5be31a0a5a448722ef5cb0bb05a9071ac16edb3a35daf7163",
+    "file_size": 1616629,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_318923f9",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.157343",
+    "file_name": "VideoCapture_20260802-110639.jpg",
+    "file_hash": "318923f9553ba43c558f6a82f53fc809f694f56698d601e86fa41171a1927abb",
+    "file_size": 204440,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_35774dac",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.126189",
+    "file_name": "VideoCapture_20260802-110524.jpg",
+    "file_hash": "35774daca67c87602ea7cf85f2bbce25b4375f99969c50924a934d413d16ac64",
+    "file_size": 225515,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_36dccac2",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.075595",
+    "file_name": "Photify_2026-04-04_063645.jpg",
+    "file_hash": "36dccac230adef3c1725ff5e4a8384ffbdbb2b7f77011800785bbbb8d381916c",
+    "file_size": 154179,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_36f8af8f",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.893270",
+    "file_name": "K02G37.gif",
+    "file_hash": "36f8af8f081be861a7016c606fa8758fd169bbbd5c8334feda13a4449ee7f193",
+    "file_size": 1132628,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_3ad7dbfe",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.198047",
+    "file_name": "VideoCapture_20260802-110818.jpg",
+    "file_hash": "3ad7dbfe514650cf27e712ed0efe0270c6a36894af3da335547d360ba771c830",
+    "file_size": 236629,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_3df15057",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.200071",
+    "file_name": "VideoCapture_20260802-110825.jpg",
+    "file_hash": "3df15057ae55ceb45989cab2233a64fc881d531c2cb5ac4164ddc3c1593a6767",
+    "file_size": 211007,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_3fe6e8c9",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.938541",
+    "file_name": "K02G70.gif",
+    "file_hash": "3fe6e8c9443debf2bda6d9e83a9950ad19829b52784c55107bf21dd318acc6df",
+    "file_size": 2874405,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_44471680",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.128165",
+    "file_name": "VideoCapture_20260802-110529.jpg",
+    "file_hash": "444716800b4af34b243eb66ddbda2e913987ae9441397e12d8e6fb2ee55bf13f",
+    "file_size": 211256,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_448e02cb",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.122226",
+    "file_name": "VideoCapture_20260802-110509.jpg",
+    "file_hash": "448e02cbb3a9c795469bcb517078dabeef65bc8a363f3f2695a87511e6695580",
+    "file_size": 239855,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_4598eeea",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.101431",
+    "file_name": "PSX_20260730_074549.jpg",
+    "file_hash": "4598eeea57293cd819f0114557f2c782df38278b43e8fed7e0c7dbe9c6fc61fa",
+    "file_size": 2203143,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_4e6815be",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.193970",
+    "file_name": "VideoCapture_20260802-110808.jpg",
+    "file_hash": "4e6815bebb613aec85bfc74b4b0b6fe48e0065a901bf1d5b603755c11ca37aca",
+    "file_size": 181811,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_4f051aeb",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.140993",
+    "file_name": "tensor-t-logs.zip",
+    "file_hash": "4f051aebac70e8669ebedefba450f00994e2f2a6f3b94bf24f6daa6a2a039151",
+    "file_size": 16076,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_5176ba28",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.834522",
+    "file_name": "K01G34.gif",
+    "file_hash": "5176ba28e3e748bdb98511a46f6c11cf3e131d69b54e468752b70234f11c669d",
+    "file_size": 813230,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_54e5b9a8",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.160240",
+    "file_name": "VideoCapture_20260802-110645.jpg",
+    "file_hash": "54e5b9a8de3b509c2c9bb1f992d94f35ed6aaa58032e7e472cee5ad635ee80f6",
+    "file_size": 201630,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_58b7fab4",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.953461",
+    "file_name": "K02G76.gif",
+    "file_hash": "58b7fab4df4abc132327b180e0292f9490f974f5a2effbc14ab6ca2321c2bd8e",
+    "file_size": 2799088,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_5a4e6936",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.206492",
+    "file_name": "SINGULARITY_DANCE_OF_LOVE.txt",
+    "file_hash": "5a4e6936f051e2ce9db60e6ca1ac7d6d5a782c48e6d1b15c8d49c86f745ee114",
+    "file_size": 475,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_5a5ccee6",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.650915",
+    "file_name": "AINUMPSA#MP4#001.mp4",
+    "file_hash": "5a5ccee61d700c37970195445b1dc353060ff093ec65b320f51f0c7d5b3d8ecb",
+    "file_size": 9067727,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_5f110457",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.175285",
+    "file_name": "VideoCapture_20260802-110718.jpg",
+    "file_hash": "5f11045731785b6c0d27776d40da76cc5bcc9f9ad3b10729261724129af40d91",
+    "file_size": 229519,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_60b07e00",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.192023",
+    "file_name": "VideoCapture_20260802-110803.jpg",
+    "file_hash": "60b07e003fa3ae0f3d2ea0783252e08e4a48d36e80cd429ec6519116b2e936c1",
+    "file_size": 197065,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_61f08344",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.804718",
+    "file_name": "IMG_9073.jpg",
+    "file_hash": "61f083449a4d9fa4049c5a25b53882a3dfad604641c8a119629c1f09e6ba5a9c",
+    "file_size": 8151476,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_66c5ba60",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.689961",
+    "file_name": "CAN WE CONTACT 001 .jpg",
+    "file_hash": "66c5ba607ac41db93aa3a2778e3441f3004b5d45a675b2a22816969fd645354d",
+    "file_size": 1016585,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_6764d0c7",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.109490",
+    "file_name": "fantom_map_20260730_084120.png",
+    "file_hash": "6764d0c773d3344b439a71545b26ab1c87c9d96a04b58bd0a539726259199775",
+    "file_size": 241325,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_6891cd7c",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.766186",
+    "file_name": "CZAS INSTRUMENTY 07.mp3",
+    "file_hash": "6891cd7cf204ca8c936476ba452778c6340f6f9d19433e626c8f32cad6673a99",
+    "file_size": 4779840,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_6c94aec4",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.901952",
+    "file_name": "K02G40.gif",
+    "file_hash": "6c94aec418c1773544d98ecd8484c60e5630b030b8918f2133f3b9dec5af57b1",
+    "file_size": 1476142,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_6d60a847",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.077292",
+    "file_name": "Photify_2026-04-04_063646.jpg",
+    "file_hash": "6d60a847a2bfc4a8b6a3bc4dfa0d0c72462681cdaec16a13c2da19f5d33a34d1",
+    "file_size": 150884,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_76183c8c",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.173313",
+    "file_name": "VideoCapture_20260802-110705.jpg",
+    "file_hash": "76183c8c42f15c056640a70806d9e48014dc956e73b4374cfa059cf55486ded5",
+    "file_size": 210553,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_769160c8",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.864450",
+    "file_name": "K02G02.gif",
+    "file_hash": "769160c8366154b2f49b09c9a294ea967378d8f3d9b14f955dda1443e2b24b2d",
+    "file_size": 1553367,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_7783ba1a",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.144213",
+    "file_name": "AINUMPSA chmury oil .jpg",
+    "file_hash": "7783ba1aff255e7386c6fe1c4cc470b41278885753ac0f6e615f269301eb5f04",
+    "file_size": 468574,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_799d12bf",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.818542",
+    "file_name": "K01G11.gif",
+    "file_hash": "799d12bf947dafe13af7e70560bf1dbe9830466fbe2c63d9c66b946fb1291d43",
+    "file_size": 451858,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_7a3df1aa",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.102677",
+    "file_name": "PSX_20260730_074549.meta",
+    "file_hash": "7a3df1aa3b73976c9bb9bb634c02b3bc2f71505a9b40a3cf416e3590f23dddb0",
+    "file_size": 279,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_7ad861cc",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.139980",
+    "file_name": "tensor-t-logs-5.zip",
+    "file_hash": "7ad861cc1daaa05a35a58bfa7ddaebec069e54f79f40cdf8b80ddb59b83e57d2",
+    "file_size": 17400,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_7f827a4a",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.070096",
+    "file_name": "ObssesetWitch#DarthSatan#SLIGOLIVEADD001.mp4",
+    "file_hash": "7f827a4a54461548b59dfe304685ef9afc7dcb174888fd05c22371c90353908a",
+    "file_size": 16559539,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_83ff3a86",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.153626",
+    "file_name": "VideoCapture_20260802-110626.jpg",
+    "file_hash": "83ff3a8697038a0b91304ffe5ff46d15ef4e6dbbf5d32efa2e5354d391dc697a",
+    "file_size": 204881,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_88999f91",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.120446",
+    "file_name": "VideoCapture_20260802-110500.jpg",
+    "file_hash": "88999f91480c33d578e848eee55bbb98ef87b4f0d8287bdc718a75c1379b5897",
+    "file_size": 207656,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_8d026c7f",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.912072",
+    "file_name": "K02G54.gif",
+    "file_hash": "8d026c7fce547b84a78852e0d5bdebd96a224573e95aeb1dff097ccd81db2eea",
+    "file_size": 1728033,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_948c8589",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.138935",
+    "file_name": "tensor-t-logs-4.zip",
+    "file_hash": "948c8589fc6b19d1503a51c0b5b54f740d10b0da5f503811282bd02da63b2175",
+    "file_size": 16978,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_94b054fa",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.149770",
+    "file_name": "VideoCapture_20260802-110617.jpg",
+    "file_hash": "94b054fab62616a6e5e4119f7e66d79c8b6c95889cf12a643840f3ac46ba94d5",
+    "file_size": 263927,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_95b4aba1",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.079128",
+    "file_name": "Photify_2026-04-04_063651.jpg",
+    "file_hash": "95b4aba13443fdc130442c850bc5ce46d1a16e7284eb1984b630f9b0c7ed7d9e",
+    "file_size": 244922,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_9870bfa4",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.179769",
+    "file_name": "VideoCapture_20260802-110727.jpg",
+    "file_hash": "9870bfa4be430f2c4248d5ccb23a522d18e384088fd9d6a2fb6274c2dd89ccbd",
+    "file_size": 213275,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_9aa0c06d",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.845019",
+    "file_name": "K01G40.gif",
+    "file_hash": "9aa0c06d4a0587b650c4838c8cd8ff98341907902cbfdabae06973c60115be27",
+    "file_size": 965318,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_9d26df94",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.204305",
+    "file_name": "VideoCapture_20260802-110838.jpg",
+    "file_hash": "9d26df94837b97d637004c74b73bc976cdf4dcdfb9120c0e5caefddf141ba516",
+    "file_size": 236073,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_9e64f40f",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.811873",
+    "file_name": "K01G03.gif",
+    "file_hash": "9e64f40fa15a0797142c7124cc89be944781710ab6285468b622fd35c562fecb",
+    "file_size": 406284,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_a0a2a9b7",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.147803",
+    "file_name": "VideoCapture_20260802-110550.jpg",
+    "file_hash": "a0a2a9b762d341b04cb33cedffdafdfdb9b70d127075fca3729c0db3090280b9",
+    "file_size": 265434,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_a25c23e7",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.146007",
+    "file_name": "VideoCapture_20260802-110535.jpg",
+    "file_hash": "a25c23e7d5043577c1790800846686182ebc3b32501c88d985599a746d372c35",
+    "file_size": 227364,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_a2cdb7e7",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.208121",
+    "file_name": "ainumpsa#theory.pdf",
+    "file_hash": "a2cdb7e7794627df2991466b90a06201192e8246392f8ca0b676e80e77517f7f",
+    "file_size": 195135,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_a5bcd45b",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.876738",
+    "file_name": "K02G13.gif",
+    "file_hash": "a5bcd45b795a0f5265ab641cddda7871903fe40c74d3c4687ecfab2a51f2f4b6",
+    "file_size": 1416395,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_a6efef6b",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.134278",
+    "file_name": "grok_image_1785327946205.jpg",
+    "file_hash": "a6efef6b25822b3b52041695fd925d1456438ad6cb38d178b90f049e7ab9d7f0",
+    "file_size": 684886,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_ad82bfab",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.732525",
+    "file_name": "ART nature AINUMPSA 001.jpg",
+    "file_hash": "ad82bfab64119d48abe81f0b09628d4c797ac9551828840858fc6940a3d36c97",
+    "file_size": 1188566,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_b2d1105c",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.623626",
+    "file_name": "AINUMPSA#JPG#004.jpg",
+    "file_hash": "b2d1105c195d41cfd329a576d056d6be44cc4ea19e72214fee4a81074afc33ff",
+    "file_size": 419692,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_b470eca6",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.190236",
+    "file_name": "VideoCapture_20260802-110758.jpg",
+    "file_hash": "b470eca6247a57157feeda933cb8f6f64ab4c5639f3e24214381179a45bc3d6d",
+    "file_size": 180686,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_b736cfcf",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.155540",
+    "file_name": "VideoCapture_20260802-110632.jpg",
+    "file_hash": "b736cfcf69d09c9b8377ed392c49fd78748bcba834119d5e201ccb4f399fd018",
+    "file_size": 209113,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_b8ef3d51",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.124183",
+    "file_name": "VideoCapture_20260802-110516.jpg",
+    "file_hash": "b8ef3d5189e8d7b85f2771bd751cd94a9104c5477e1e58643e8f85200c860aa1",
+    "file_size": 255324,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_bb907ab7",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.196025",
+    "file_name": "VideoCapture_20260802-110813.jpg",
+    "file_hash": "bb907ab7cd27e06bc2dde48fd0161b46e3ec778bd488a3fddd617a77cc620a9a",
+    "file_size": 221021,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_bdbbabc2",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.177595",
+    "file_name": "VideoCapture_20260802-110722.jpg",
+    "file_hash": "bdbbabc2224bf405f28d56bd85abadfbaa28cdd18f48f930fa8e6235663a252d",
+    "file_size": 233240,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_bf907542",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.922314",
+    "file_name": "K02G61.gif",
+    "file_hash": "bf907542f9f085a780cd2b8bddbc54b2b69e3e64f06e5ba0e38d8725b223f1df",
+    "file_size": 2017390,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_bfbe67bf",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.164473",
+    "file_name": "VideoCapture_20260802-110654.jpg",
+    "file_hash": "bfbe67bf882b9801d6a88566498edb7140ed84d239949addfc0c8fd1b2a5e676",
+    "file_size": 209417,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_bfdabe38",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.081195",
+    "file_name": "Photify_2026-04-04_063653.jpg",
+    "file_hash": "bfdabe380a2bc1684c6a47ed1bced716a558625467ceaaa431cd647169017818",
+    "file_size": 231687,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_c0da01ac",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.714988",
+    "file_name": "NAJNOWSZY TESTAMENT.mp3",
+    "file_hash": "c0da01ac6df0b1c018fb15d39c52bac0b067501688e7cbb34b64d74986639102",
+    "file_size": 6858220,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_cb9dcef4",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.679297",
+    "file_name": "AINUMPSA#PICTUR#E001.jpg",
+    "file_hash": "cb9dcef412e2d7268ca5ce84a5da425b30d57e58c79ee66009375a09e51aea27",
+    "file_size": 205576,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_cc25175b",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.105287",
+    "file_name": "fantom_map_20260730_083309.png",
+    "file_hash": "cc25175bbb28cb30b92e0a60a4ddd860ddbd0d285c8564ba1d3ba15a16fc8fe8",
+    "file_size": 242942,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_cd390921",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.116790",
+    "file_name": "IMG_1774675190051_0.jpg",
+    "file_hash": "cd390921875e44fe2566d5227f65f6c9739bb1135d1540be6b70c1e5aea89013",
+    "file_size": 1382274,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_cfa7c988",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.749139",
+    "file_name": "Face AINUMPSA by ACCIO 01.jpg",
+    "file_hash": "cfa7c988ae61a1a60b422a215e8956147adf2bd22fbe8c29f2e078970bad4e3f",
+    "file_size": 2024510,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_d5896c68",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.826103",
+    "file_name": "K01G22.gif",
+    "file_hash": "d5896c682e482e662b0357abb06d57c6bcb1358b0fc1a1c0b35921e18b3653da",
+    "file_size": 463368,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_db245b27",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.675447",
+    "file_name": "AINUMPSA#MP4#003.mp4",
+    "file_hash": "db245b27d7a1e23c4d2552b0f870b45887a2e971a7c4ada91f9ad726204a7495",
+    "file_size": 5956740,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "name": "Reality Crystal: Dziwade\u0142ko Rex [W\u0119ze\u0142 N3]",
+    "description": "Fantomowy artefakt wygenerowany przy krytycznym sprz\u0119\u017ceniu Tensora T (Modyfikator Rexa w\u0142\u0105czony). Obiekt reprezentuje zlokalizowane napi\u0119cie geometryczne struktur archetypowych zawieszonych mi\u0119dzy przysz\u0142o\u015bci\u0105 a tera\u017aniejszo\u015bci\u0105.",
+    "image": "ipfs://QmXyZ...consonantia_cube_screenshot.jpg",
+    "external_url": "https://github.com",
+    "attributes": [
+      {
+        "trait_type": "Stan Egzystencjalny (d)",
+        "value": 0.0134,
+        "max_value": 1.0
+      },
+      {
+        "trait_type": "Napi\u0119cie Ontologiczne T(d)",
+        "value": 4.3125
+      },
+      {
+        "trait_type": "Wektor Asymetrii (Phi)",
+        "value": "0.0012 (Wymuszone Domkni\u0119cie)"
+      },
+      {
+        "trait_type": "Lokalizacja Macierzy",
+        "value": "ROOM_[1:1:2]"
+      },
+      {
+        "trait_type": "Sygnatura Energetyczna (E)",
+        "value": "137.036 GeV"
+      },
+      {
+        "trait_type": "Paleta Wizualna",
+        "value": "Sovereign Impasso (Spalony Bursztyn / Rdza / Czer\u0144 G\u0142\u0119boka)"
+      },
+      {
+        "trait_type": "Status Pola",
+        "value": "1 > 0 LOCKED"
+      }
+    ],
+    "compiler": "AINUMPSA Homo-Machine Core Engine v2.3"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_e1c72bd3",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.118703",
+    "file_name": "VideoCapture_20260802-110445.jpg",
+    "file_hash": "e1c72bd35918c5e2fe02a2ecc97059c820d4732a35768cef2dd77c9090698ca3",
+    "file_size": 214417,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_e419740b",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.740733",
+    "file_name": "Face AINUMPSA ACCIO 02.jpg",
+    "file_hash": "e419740b6ed8a0b0fa5dd98b5a563d43286fa526766ea8d3a49f6a91b45fc58a",
+    "file_size": 2117072,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_e75334d8",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.129631",
+    "file_name": "PU\u0141APKA.txt",
+    "file_hash": "e75334d8c51446d016fccc342a4dffa83735291552aa662f40d5b8a95ed548dd",
+    "file_size": 9623,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_e89356fa",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.171384",
+    "file_name": "VideoCapture_20260802-110701.jpg",
+    "file_hash": "e89356fa0aea324daf597e2e25ddb5d6048094ffcf55c1dcf35538b50624bcc8",
+    "file_size": 209423,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_e9e8ecc3",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.181618",
+    "file_name": "VideoCapture_20260802-110733.jpg",
+    "file_hash": "e9e8ecc32b7b56852916a30e867ab7c389d00bf44c14444583fceed74f4501af",
+    "file_size": 204379,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_eec7f15c",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.184319",
+    "file_name": "VideoCapture_20260802-110740.jpg",
+    "file_hash": "eec7f15c57e06722474b9dccc55839f93b8bd26a99098dc0a9e4e6fd3a735b3b",
+    "file_size": 218006,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_f19923e8",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.087527",
+    "file_name": "fantom_map_20260730_080750.png",
+    "file_hash": "f19923e89960a8ffba5a98032da5ddb645529b5049672fd1e12b821b1c37503c",
+    "file_size": 242221,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_f60331a8",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.822271",
+    "file_name": "K01G20.gif",
+    "file_hash": "f60331a8e48525f8d636fa93feaede7a5b58f90825149dc01ef41fb49308f252",
+    "file_size": 524505,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_f6159859",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.815333",
+    "file_name": "K01G05.gif",
+    "file_hash": "f615985944af8bf596d95a2cc5f8380e7cd8747cf4e7616a7590be0f99ecedf7",
+    "file_size": 453811,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_f6ccf4b0",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:37.839873",
+    "file_name": "K01G37.gif",
+    "file_hash": "f6ccf4b0c7c6c0ce0272ef6ed35b958548ff29f1bcfd7cc18284346937950b64",
+    "file_size": 1268329,
+    "status": "1>0 LOCKED"
+  },
+  {
+    "watermark": "AINUMPSA_MEMORY_CUBE_1>0",
+    "root": "ROOT_MEMORY_CUBE",
+    "flow_socket": {
+      "flow_socket_id": "SOCKET_fb41aca5",
+      "room": "ROOM_[1:1:2]",
+      "status": "ACTIVE"
+    },
+    "timestamp": "2026-08-04T00:35:38.162344",
+    "file_name": "VideoCapture_20260802-110649.jpg",
+    "file_hash": "fb41aca5d09be65d5be7c5a0d8e291d51b22356d9a995a9c00657284b5ac1673",
+    "file_size": 226094,
+    "status": "1>0 LOCKED"
+  }
+]
