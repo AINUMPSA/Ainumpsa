@@ -564,12 +564,12 @@ function updateEchoLog() {
   log.innerHTML = 'ECHO TRACE:<br>' + traceLog.slice(-5).map(t =>
     `  [${t.frequency.toFixed(0)} Hz] strength=${t.strength.toFixed(2)} @ pulse #${t.pulse}`
   ).join('<br>');
-  document.getElementById('pulseCount').textContent = field.pulseCount;
-  document.getElementById('traceCount').textContent = traceLog.length;
+  // [DISABLED by system-state patch] document.getElementById('pulseCount').textContent = field.pulseCount;
+  // [DISABLED by system-state patch] document.getElementById('traceCount').textContent = traceLog.length;
 }
 
 function onFieldEvent(event) {
-  field.pulseCount++;
+  // [DISABLED by system-state patch] field.pulseCount++;
   traceLog.push({
     frequency: event.frequency,
     strength: event.strength,
@@ -1008,6 +1008,33 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
 });
+
+// === PULSES / ECHOES — dynamiczne liczniki z danych systemu ===
+async function loadPulseEchoCounters() {
+  try {
+    // PULSES = liczba Reality Crystals (tokens_history.json)
+    const tr = await fetch("tokens_history.json");
+    if (tr.ok) {
+      const tokens = await tr.json();
+      const n = Array.isArray(tokens) ? tokens.length : 0;
+      const el = document.getElementById("pulseCount");
+      if (el) el.textContent = n;
+    }
+  } catch (e) { console.warn("tokens_history fetch failed:", e); }
+
+  try {
+    // ECHOES = liczba śladów collision (status_report.txt lub manifest)
+    const sr = await fetch("status_report.txt");
+    if (sr.ok) {
+      const txt = await sr.text();
+      const m = txt.match(/\[COLLISION\]\s+(\d+)\s+plików/);
+      const el = document.getElementById("traceCount");
+      if (el && m) el.textContent = m[1];
+    }
+  } catch (e) { console.warn("status_report fetch failed:", e); }
+}
+loadPulseEchoCounters();
+
 </script>
 
 <div id="zora-vault-hud" style="position:fixed;top:14px;right:14px;z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:monospace;">
