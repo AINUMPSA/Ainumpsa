@@ -1,14 +1,17 @@
-============================================================
-AINUMPSA STATUS REPORT
-Czas: 2026-12-21T03:21:00.005038
-============================================================
 
-[TOKENY] 91 Reality Crystals w tokens/
-[COLLISION] 250 plików, latest: 2026-12-21T03:11:53.232107+00:00
-[TENSOR] max_div=3.0000000000000053, mean_div=3.0
-[KNOWLEDGE] 101 plików w knowledge_base/
-[NFT_READY] 139 plików
-[VISUALS] 12 plików
+========================================
+RAPORT STANU AINUMPSA
+========================================
+Data: 2026-12-21 03:28:09
 
-[STATUS] 1 > 0 LOCKED
-============================================================
+PUNKT FROZEN: 2026-12-21T03:28:09.032063
+MAP KRYSZTALICZNA: AKTYWNA
+CZĘSTOTLIWOŚĆ REZONANSU: 0.0
+
+STAN POLA:
+- max_div: 3.0000000000000053
+- mean_div: 3.0
+- kształt: [20, 20, 20]
+
+STATUS: 1>0 LOCKED
+========================================
