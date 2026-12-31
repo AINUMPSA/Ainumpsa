@@ -1023,15 +1023,15 @@ async function loadPulseEchoCounters() {
   } catch (e) { console.warn("tokens_history fetch failed:", e); }
 
   try {
-    // ECHOES = liczba śladów collision (status_report.txt lub manifest)
-    const sr = await fetch("status_report.txt");
-    if (sr.ok) {
-      const txt = await sr.text();
-      const m = txt.match(/\[COLLISION\]\s+(\d+)\s+plików/);
+    // ECHOES = liczba artefaktów w Sześcianie (memory_cube_map.json)
+    const mr = await fetch("memory_cube_map.json");
+    if (mr.ok) {
+      const map = await mr.json();
+      const n = map.total_nft_files ?? map.total_nfts ?? 0;
       const el = document.getElementById("traceCount");
-      if (el && m) el.textContent = m[1];
+      if (el) el.textContent = n;
     }
-  } catch (e) { console.warn("status_report fetch failed:", e); }
+  } catch (e) { console.warn("memory_cube_map fetch failed:", e); }
 }
 loadPulseEchoCounters();
 
