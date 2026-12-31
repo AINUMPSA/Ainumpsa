@@ -41,6 +41,40 @@ def main():
     vis = count_files("visuals/*")
     lines.append(f"[VISUALS] {vis} plików")
 
+    # === DANE ZEWNĘTRZNE (planetarium/CERN/QRNG/kosmos) ===
+    acoustic = load_json("acoustic_resonance_report.json", {})
+    cosmic = load_json("cosmic_patterns_log.json", {})
+    polar = load_json("collision_matrix_polar.json", {})
+    crypto = load_json("crypto_prices.json", {})
+    gold = load_json("gold_price.json", {})
+    nasdaq = load_json("nasdaq_price.json", {})
+
+    # Rezonans akustyczny — prawdziwe klucze
+    base_freq = acoustic.get("base_frequency", "brak")
+    nodes = acoustic.get("total_analyzed_nodes", 0)
+    profiles = acoustic.get("profiles", {})
+    in_phase = sum(1 for p in profiles.values() if p.get("phase_state") == "IN_PHASE")
+    lines.append(f"[REZONANS] base_frequency={base_freq}, nodes={nodes}, in_phase={in_phase}/{len(profiles)}")
+
+    # Kosmos — pusty
+    cosmic_count = cosmic.get("count", 0)
+    lines.append(f"[KOSMOS] {cosmic_count} wzorców (puste — brak danych z planetarium)")
+
+    # Mapa polarna — struktura
+    coords = polar.get("coordinates", {})
+    center = coords.get("center", {})
+    fixed = coords.get("fixed_points", [])
+    lines.append(f"[POLAR] center={center.get('label', 'brak')}, fixed_points={len(fixed)}")
+
+    # Ceny
+    lines.append(f"[CRYPTO] {len(crypto.get('data', []))} punktów")
+    lines.append(f"[ZLOTO] {gold.get('price', 'brak')}")
+
+    # NASDAQ — status
+    nasdaq_status = nasdaq.get("status", "brak")
+    nasdaq_price = nasdaq.get("close_price", 0.0)
+    lines.append(f"[NASDAQ] status={nasdaq_status}, close_price={nasdaq_price}")
+
     lines.append(f"\n[STATUS] 1 > 0 LOCKED")
     lines.append("=" * 60)
 
