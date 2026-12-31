@@ -65,3 +65,6 @@ sovereign_test_*.json
 ready_to_mint/
 inputs/**/*_overlord.png
 input_hub/**/*_overlord.png
+
+# AINUMPSA - generowane lokalnie (workflow też generuje)
+status_report.txt
