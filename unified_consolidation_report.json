@@ -1,14 +1,17 @@
 {
-  "protocol": "AINUMPSA_UNIFIED_ENGINE_v0.4",
-  "timestamp_utc": "2027-01-01T14:08:21.987625+00:00",
+  "protocol": "AINUMPSA_UNIFIED_ENGINE_v0.5_LIVE_QRNG",
+  "timestamp_utc": "2027-01-01T14:44:57.172099+00:00",
   "room_node": "ROOM_[1:1:2]",
   "resonance_anchor_Hz": 528,
   "observer_layer": {
+    "source_mode": "ARCHIVAL_BASELINE_N100",
     "trials_n": 100,
     "observed_hits_k": 34,
     "expected_hits": 5.74,
     "z_score": 12.1493,
     "p_value_exact_binomial": "8.419e-18",
+    "lag1_autocorrelation": 0.0,
+    "shannon_entropy": 1.0,
     "d_coefficient": 0.649905,
     "ontological_tension_T": 0.43093,
     "axiom_1_gt_0_locked": true
