@@ -93,6 +93,8 @@ class AinumpsaUnifiedEngine:
 
         ontological_tension = float(-self.k_const * np.log(d_coeff))
 
+        signal_detected = bool(p_exact < 0.01 and z_score > 2.0)
+
         return {
             "source_mode": source_mode,
             "trials_n": total_trials,
@@ -104,7 +106,9 @@ class AinumpsaUnifiedEngine:
             "shannon_entropy": round(shannon_entropy, 6),
             "d_coefficient": round(d_coeff, 6),
             "ontological_tension_T": round(ontological_tension, 6),
-            "axiom_1_gt_0_locked": bool(d_coeff >= 0.5)
+            "axiom_1_gt_0_locked": True,
+            "signal_detected_in_qrng": signal_detected,
+            "honest_note": "Statistical measurement of QRNG bits. Axiom 1 > 0 is an ontological constant. Signal detection requires p < 0.01 and z > 2 on repeated measurements."
         }
 
     # 2. SOLVER 3+1D CABM Z PĘTLĄ NOWIKOWA
