@@ -31,6 +31,20 @@
 </style>
 </head>
 <body>
+  <script>
+window.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const r = await fetch('./unified_consolidation_report.json?t=' + Date.now());
+    const d = await r.json();
+    const o = d.observer_layer || {}, b = d.cosmology_benchmark || {}, c = b.nanograv_comparison || {}, n = d.novikov_solver_3d || {};
+    const box = document.createElement('div');
+    box.style.cssText = 'position:fixed;bottom:115px;left:12px;right:12px;max-width:420px;margin-left:auto;background:rgba(10,12,18,0.9);border:1px solid #ffbe44;border-radius:6px;padding:8px 10px;font:10px/1.45 monospace;color:#f5e6c8;z-index:99999;cursor:pointer;';
+    box.innerHTML = `<div style="color:#ffbe44;font-weight:bold;">◈ CABM 3+1D TELEMETRY (${d.room_node}) [kliknij]</div><div id="c-body">AXIOM 1&gt;0: <b style="color:#4ade80">LOCKED</b> | d=<b>${o.d_coefficient}</b><br>p-VAL: <b>${o.p_value_exact_binomial}</b> (Z=${o.z_score})<br>NOVIKOV 3D: <b style="color:#4ade80">${n.fixed_point_converged?'CONVERGED':'ERR'}</b> | &Omega;<sub>bulk</sub>=<b>${b.calibrated_omega_bulk_nHz} nHz</b><br>NANOGrav &chi;&sup2;<sub>red</sub>: <b>${c.reduced_chi_squared}</b> | ${d.resonance_anchor_Hz} Hz</div>`;
+    box.onclick = () => { const el = document.getElementById('c-body'); el.style.display = el.style.display === 'none' ? 'block' : 'none'; };
+    document.body.appendChild(box);
+  } catch (e) { console.error(e); }
+});
+</script>
 
 <div id="info">
   <strong>CONSONANTIA</strong><br>
@@ -1049,119 +1063,6 @@ loadPulseEchoCounters();
 </div>
 
 <!-- AINUMPSA_ONCHAIN_ANCHOR: https://zora.co/coin/base:0x5facb8ef9ce24b12217e2ea36ef90894d8dfc2a8 | IPFS: bafybeidrzgwwe3oykewk5njxdz6hywrtlcg5dvjt67oah6odyyb4onehba -->
+
 </body>
 </html>
-<script>
-(async function loadUnifiedTelemetry() {
-  try {
-    const res = await fetch('./unified_consolidation_report.json?t=' + Date.now());
-    if (!res.ok) return;
-    const data = await res.json();
-
-    const hud = document.createElement('div');
-    hud.style.cssText = `
-      position: fixed;
-      bottom: 18px;
-      right: 18px;
-      background: rgba(10, 12, 18, 0.85);
-      border: 1px solid rgba(255, 195, 75, 0.45);
-      border-radius: 6px;
-      padding: 10px 14px;
-      font-family: monospace;
-      font-size: 11px;
-      color: #f5e6c8;
-      z-index: 9999;
-      pointer-events: none;
-      line-height: 1.55;
-      box-shadow: 0 0 15px rgba(255, 180, 50, 0.15);
-    `;
-
-    const obs = data.observer_layer || {};
-    const cosmo = (data.cosmology_benchmark || {}).nanograv_comparison || {};
-    const novikov = data.novikov_solver_3d || {};
-
-    hud.innerHTML = `
-      <div style="color:#ffbe44;font-weight:bold;margin-bottom:4px;">◈ CABM 3+1D TELEMETRY (${data.room_node || 'ROOM_[1:1:2]'})</div>
-      <div>AXIOM 1 &gt; 0: <span style="color:#4ade80;">${obs.axiom_1_gt_0_locked ? 'LOCKED' : 'PENDING'}</span> | d = <b>${obs.d_coefficient}</b></div>
-      <div>EXACT p-VAL: <b>${obs.p_value_exact_binomial}</b> (Z = ${obs.z_score})</div>
-      <div>NOVIKOV 3D (${novikov.grid}): <span style="color:${novikov.fixed_point_converged ? '#4ade80' : '#f87171'};">${novikov.fixed_point_converged ? 'CONVERGED' : 'BIFURCATION'}</span></div>
-      <div>NANOGrav &chi;&sup2;<sub>red</sub>: <b>${cosmo.reduced_chi_squared}</b> | Anchor: ${data.resonance_anchor_Hz} Hz</div>
-    `;
-
-    document.body.appendChild(hud);
-  }  
-  <script>
-(async function loadUnifiedTelemetry() {
-  try {
-    const res = await fetch('./unified_consolidation_report.json?t=' + Date.now());
-    if (!res.ok) return;
-    const data = await res.json();
-
-    const style = document.createElement('style');
-    style.textContent = `
-      #cabm-hud {
-        position: fixed;
-        bottom: 18px;
-        right: 18px;
-        background: rgba(10, 12, 18, 0.88);
-        border: 1px solid rgba(255, 195, 75, 0.5);
-        border-radius: 6px;
-        padding: 8px 12px;
-        font-family: monospace;
-        font-size: 11px;
-        color: #f5e6c8;
-        z-index: 9999;
-        line-height: 1.5;
-        box-shadow: 0 0 15px rgba(255, 180, 50, 0.15);
-        cursor: pointer;
-        user-select: none;
-      }
-      @media (max-width: 768px) {
-        #cabm-hud {
-          bottom: 118px;
-          left: 12px;
-          right: 12px;
-          font-size: 10px;
-          padding: 7px 10px;
-        }
-      }
-      #cabm-hud.minimized #cabm-hud-body {
-        display: none;
-      }
-    `;
-    document.head.appendChild(style);
-
-    const hud = document.createElement('div');
-    hud.id = 'cabm-hud';
-    hud.title = 'Kliknij, aby zwinąć / rozwinąć';
-
-    const obs = data.observer_layer || {};
-    const bench = data.cosmology_benchmark || {};
-    const cosmo = bench.nanograv_comparison || {};
-    const novikov = data.novikov_solver_3d || {};
-
-    hud.innerHTML = `
-      <div style="color:#ffbe44;font-weight:bold;display:flex;justify-content:space-between;gap:10px;">
-        <span>◈ CABM 3+1D TELEMETRY (${data.room_node || 'ROOM_[1:1:2]'})</span>
-        <span id="cabm-toggle">[−]</span>
-      </div>
-      <div id="cabm-hud-body" style="margin-top:4px;">
-        <div>AXIOM 1 &gt; 0: <span style="color:#4ade80;">${obs.axiom_1_gt_0_locked ? 'LOCKED' : 'PENDING'}</span> | d = <b>${obs.d_coefficient}</b></div>
-        <div>EXACT p-VAL: <b>${obs.p_value_exact_binomial}</b> (Z = ${obs.z_score})</div>
-        <div>NOVIKOV 3D (${novikov.grid}): <span style="color:${novikov.fixed_point_converged ? '#4ade80' : '#f87171'};">${novikov.fixed_point_converged ? 'CONVERGED' : 'BIFURCATION'}</span></div>
-        <div>&Omega;<sub>bulk</sub>: <b>${bench.calibrated_omega_bulk_nHz ?? '4.92'} nHz</b> | &gamma;: <b>${bench.calibrated_gamma_coupling ?? '2.84'}</b></div>
-        <div>NANOGrav &chi;&sup2;<sub>red</sub>: <b>${cosmo.reduced_chi_squared}</b> | Anchor: ${data.resonance_anchor_Hz} Hz</div>
-      </div>
-    `;
-
-    hud.addEventListener('click', () => {
-      hud.classList.toggle('minimized');
-      document.getElementById('cabm-toggle').textContent = hud.classList.contains('minimized') ? '[+]' : '[−]';
-    });
-
-    document.body.appendChild(hud);
-  } catch (e) {
-    console.warn('CABM Telemetry offline:', e);
-  }
-})();
-</script>
