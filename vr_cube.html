@@ -1089,8 +1089,80 @@ loadPulseEchoCounters();
     `;
 
     document.body.appendChild(hud);
+  }  
+  <script>
+(async function loadUnifiedTelemetry() {
+  try {
+    const res = await fetch('./unified_consolidation_report.json?t=' + Date.now());
+    if (!res.ok) return;
+    const data = await res.json();
+
+    const style = document.createElement('style');
+    style.textContent = `
+      #cabm-hud {
+        position: fixed;
+        bottom: 18px;
+        right: 18px;
+        background: rgba(10, 12, 18, 0.88);
+        border: 1px solid rgba(255, 195, 75, 0.5);
+        border-radius: 6px;
+        padding: 8px 12px;
+        font-family: monospace;
+        font-size: 11px;
+        color: #f5e6c8;
+        z-index: 9999;
+        line-height: 1.5;
+        box-shadow: 0 0 15px rgba(255, 180, 50, 0.15);
+        cursor: pointer;
+        user-select: none;
+      }
+      @media (max-width: 768px) {
+        #cabm-hud {
+          bottom: 118px;
+          left: 12px;
+          right: 12px;
+          font-size: 10px;
+          padding: 7px 10px;
+        }
+      }
+      #cabm-hud.minimized #cabm-hud-body {
+        display: none;
+      }
+    `;
+    document.head.appendChild(style);
+
+    const hud = document.createElement('div');
+    hud.id = 'cabm-hud';
+    hud.title = 'Kliknij, aby zwinąć / rozwinąć';
+
+    const obs = data.observer_layer || {};
+    const bench = data.cosmology_benchmark || {};
+    const cosmo = bench.nanograv_comparison || {};
+    const novikov = data.novikov_solver_3d || {};
+
+    hud.innerHTML = `
+      <div style="color:#ffbe44;font-weight:bold;display:flex;justify-content:space-between;gap:10px;">
+        <span>◈ CABM 3+1D TELEMETRY (${data.room_node || 'ROOM_[1:1:2]'})</span>
+        <span id="cabm-toggle">[−]</span>
+      </div>
+      <div id="cabm-hud-body" style="margin-top:4px;">
+        <div>AXIOM 1 &gt; 0: <span style="color:#4ade80;">${obs.axiom_1_gt_0_locked ? 'LOCKED' : 'PENDING'}</span> | d = <b>${obs.d_coefficient}</b></div>
+        <div>EXACT p-VAL: <b>${obs.p_value_exact_binomial}</b> (Z = ${obs.z_score})</div>
+        <div>NOVIKOV 3D (${novikov.grid}): <span style="color:${novikov.fixed_point_converged ? '#4ade80' : '#f87171'};">${novikov.fixed_point_converged ? 'CONVERGED' : 'BIFURCATION'}</span></div>
+        <div>&Omega;<sub>bulk</sub>: <b>${bench.calibrated_omega_bulk_nHz ?? '4.92'} nHz</b> | &gamma;: <b>${bench.calibrated_gamma_coupling ?? '2.84'}</b></div>
+        <div>NANOGrav &chi;&sup2;<sub>red</sub>: <b>${cosmo.reduced_chi_squared}</b> | Anchor: ${data.resonance_anchor_Hz} Hz</div>
+      </div>
+    `;
+
+    hud.addEventListener('click', () => {
+      hud.classList.toggle('minimized');
+      document.getElementById('cabm-toggle').textContent = hud.classList.contains('minimized') ? '[+]' : '[−]';
+    });
+
+    document.body.appendChild(hud);
   } catch (e) {
     console.warn('CABM Telemetry offline:', e);
   }
 })();
 </script>
+
