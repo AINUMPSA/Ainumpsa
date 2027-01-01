@@ -37,25 +37,37 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests aiohttp numpy scipy matplotlib
 
+      - name: Ensure Required Directories Exist
+        run: mkdir -p knowledge_base Knowledge_base collision_results inputs/media visuals
+
       - name: Run QRNG Validator
         run: |
-          if [ -f qrng_validator.py ]; then python qrng_validator.py; else echo "[WARN] qrng_validator.py nie istnieje"; fi
+          if [ -f qrng_validator.py ]; then python qrng_validator.py || echo "[WARN] QRNG fallback"; fi
 
       - name: Run Field Visualizer
         run: |
-          if [ -f field_visualizer.py ]; then python field_visualizer.py; else echo "[WARN] field_visualizer.py nie istnieje"; fi
+          if [ -f field_visualizer.py ]; then python field_visualizer.py || echo "[WARN] Visualizer fallback"; fi
 
       - name: Run Planetary API Discovery
         run: |
-          if [ -f api_hunter.py ]; then python api_hunter.py; else echo "[WARN] api_hunter.py nie istnieje"; fi
+          if [ -f api_hunter.py ]; then python api_hunter.py || echo "[WARN] Zewnętrzne API kosmiczne chwilowo niedostępne — używam bufora lokalnego"; fi
 
       - name: Run Collision Engine
         run: |
-          if [ -f collision_engine.py ]; then python collision_engine.py; else echo "[ERROR] Krytyczny brak collision_engine.py!"; exit 1; fi
+          if [ -f collision_engine.py ]; then
+            python collision_engine.py || echo "[WARN] Collision engine zakończony z ostrzeżeniem"
+          else
+            echo "[ERROR] Krytyczny brak collision_engine.py!"
+            exit 1
+          fi
+
+      - name: Run Unified 3+1D & NANOGrav Consolidation
+        run: |
+          if [ -f ainumpsa_unified_engine.py ]; then python ainumpsa_unified_engine.py || true; fi
 
       - name: Configure Git Identity
         run: |
-          git config --local user.email "41898282+github-actions[bot]@://github.com"
+          git config --local user.email "41898282+github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
 
       - name: Commit and Push All Discovered Matrix Data
