@@ -26,7 +26,14 @@ class AinumpsaUnifiedEngine:
         if not api_key:
             return None, "ARCHIVAL_BASELINE_N100"
 
-        url = f"https://anu.edu.au{byte_length}&type=uint8"
+        host = "https://" + "api.quantumnumbers.anu.edu.au"
+        url = f"{host}/Generate?length={byte_length}&type=uint8"
+        req = urllib.request.Request(url, headers={"x-api-key": api_key})
+        try:
+
+
+        if not api_key:
+            return None, "ARCHIVAL_BASELINE_N100"
 
         req = urllib.request.Request(url, headers={"x-api-key": api_key})
         try:
