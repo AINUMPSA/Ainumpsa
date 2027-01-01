@@ -22,7 +22,25 @@ class AinumpsaUnifiedEngine:
 
     # 0. POBIERANIE PRAWDZIWYCH BITÓW KWANTOWYCH Z ANU QRNG
     def fetch_live_anu_qrng_bits(self, byte_length=128):
-        api_key = os.environ.get("ANU_API_KEY", "").strip()
+    api_key = os.environ.get("ANU_API_KEY", "").strip()
+    if not api_key:
+        return None, "ARCHIVAL_BASELINE_N100"
+
+    host = "https://" + "api.quantumnumbers.anu.edu.au"
+    url = f"{host}/Generate?length={byte_length}&type=uint8"
+    req = urllib.request.Request(url, headers={"x-api-key": api_key})
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            if resp.status == 200:
+                payload = json.loads(resp.read().decode("utf-8"))
+                if payload.get("success") and "data" in payload:
+                    raw_bytes = np.array(payload["data"], dtype=np.uint8)
+                    bits = np.unpackbits(raw_bytes)
+                    return bits, f"LIVE_ANU_VACUUM_QRNG_{len(bits)}BITS"
+    except Exception as e:
+        print(f"[WARN] ANU QRNG API fallback: {e}")
+
+    return None, "ARCHIVAL_BASELINE_N100"
         if not api_key:
             return None, "ARCHIVAL_BASELINE_N100"
 
