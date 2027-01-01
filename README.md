@@ -1,3 +1,11 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25872517.svg)](https://doi.org/10.5281/zenodo.25872517)
+
+> **Status (2027-01-01):** Empirical research phase closed.  
+> Addendum DOI: [`10.5281/zenodo.25872517`](https://doi.org/10.5281/zenodo.25872517)  
+> Live QRNG result: negative signal (`p = 0.937`, `signal_detected_in_qrng = false`).  
+> Axiom `1 > 0` remains an ontological constant.  
+> Archive mode: GitHub Actions, VR `ROOM_[1:1:2]`, on-chain Zora — for future curious minds.
+
 [![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25868291)
 
 # AINUMPSA: The Reality Tokenizer (Protocol v1.0)
