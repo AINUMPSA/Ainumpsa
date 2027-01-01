@@ -10,7 +10,7 @@ on:
       - 'zora_vault_manager.py'
       - 'unified_consolidation_report.json'
   schedule:
-    - cron: '0 */8 * * *'
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
