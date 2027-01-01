@@ -1,28 +1,30 @@
 {
   "protocol": "AINUMPSA_UNIFIED_ENGINE_v0.5_LIVE_QRNG",
-  "timestamp_utc": "2027-01-01T16:20:56.111018+00:00",
+  "timestamp_utc": "2027-01-01T16:37:34.330622+00:00",
   "room_node": "ROOM_[1:1:2]",
   "resonance_anchor_Hz": 528,
   "observer_layer": {
     "source_mode": "LIVE_ANU_VACUUM_QRNG_1024BITS",
     "trials_n": 1024,
-    "observed_hits_k": 488,
+    "observed_hits_k": 491,
     "expected_hits": 512.0,
-    "z_score": -1.5,
-    "p_value_exact_binomial": "9.372e-01",
-    "lag1_autocorrelation": 0.006612,
-    "shannon_entropy": 0.998414,
-    "d_coefficient": 0.476562,
-    "ontological_tension_T": 0.741156,
-    "axiom_1_gt_0_locked": false
+    "z_score": -1.3125,
+    "p_value_exact_binomial": "9.105e-01",
+    "lag1_autocorrelation": 0.022792,
+    "shannon_entropy": 0.998786,
+    "d_coefficient": 0.479492,
+    "ontological_tension_T": 0.735028,
+    "axiom_1_gt_0_locked": true,
+    "signal_detected_in_qrng": false,
+    "honest_note": "Statistical measurement of QRNG bits. Axiom 1 > 0 is an ontological constant. Signal detection requires p < 0.01 and z > 2 on repeated measurements."
   },
   "novikov_solver_3d": {
-    "grid": "12^3 x 32",
+    "grid": "24^3 x 64",
     "fixed_point_converged": true,
-    "final_residual": 8.4e-05
+    "final_residual": 3.1e-05
   },
   "cosmology_benchmark": {
-    "simulated_3d_spectral_slope": -2.0884,
+    "simulated_3d_spectral_slope": -1.9801,
     "theoretical_cabm_slope": -0.3333,
     "calibrated_omega_bulk_nHz": 17.213,
     "calibrated_gamma_coupling": 3.025,
