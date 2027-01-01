@@ -1,45 +1,69 @@
 import json
+import math
 import numpy as np
 from datetime import datetime, timezone
 
+try:
+    from scipy.stats import binomtest
+    HAS_SCIPY = True
+except ImportError:
+    HAS_SCIPY = False
+
+
 class AinumpsaUnifiedEngine:
     def __init__(self, grid_size=24, time_steps=64, beta=0.18, omega_bulk=0.35, k_const=1.0):
-        self.N = grid_size          # Siatka przestrzenna 3D (N x N x N)
-        self.nt = time_steps        # Kroki czasowe
-        self.beta = beta            # Sprzężenie retroperspektywne Nowikowa
-        self.omega_bulk = omega_bulk # Częstotliwość progowa przestrzeni bulk
-        self.k_const = k_const      # Stała skalowania napięcia ontologicznego
+        self.N = grid_size            # Siatka przestrzenna 3D (N x N x N)
+        self.nt = time_steps          # Kroki czasowe
+        self.beta = beta              # Sprzężenie retroperspektywne Nowikowa
+        self.omega_bulk = omega_bulk  # Częstotliwość progowa przestrzeni bulk
+        self.k_const = k_const        # Stała skalowania napięcia ontologicznego
 
-    # 1. MODUŁ ONTOLOGICZNY I QRNG (Zenodo: 18513900 & 19428837)
-    def evaluate_observer_intent(self, bit_stream=None, target_z=12.14):
-        if bit_stream is None:
-            # Symulacja próby z odchyleniem odpowiadającym Z = 12.14 (lub wczytanie pliku QRNG)
-            n_bits = 10000
-            p_bias = 0.5 + (target_z / (2 * np.sqrt(n_bits)))
-            bit_stream = np.random.binomial(1, min(p_bias, 0.99), size=n_bits)
+    # 1. MODUŁ ONTOLOGICZNY I QRNG (Dokładny test dwumianowy)
+    def evaluate_observer_intent(self, bit_stream=None, observed_hits=34, total_trials=100, expected_prob=0.0574):
+        if bit_stream is not None:
+            total_trials = len(bit_stream)
+            observed_hits = int(np.sum(bit_stream))
+            expected_prob = 0.5  # Dla surowego strumienia bitów 0/1
 
-        ones_ratio = float(np.mean(bit_stream))
-        z_score = (np.sum(bit_stream) - 0.5 * len(bit_stream)) / (0.5 * np.sqrt(len(bit_stream)))
+        if total_trials <= 0:
+            raise ValueError("Liczba prób (total_trials) musi być większa od zera.")
 
-        # Współczynnik istnienia d w (0, 1] oraz napięcie ontologiczne T(d) = -k ln(d)
-        d_coeff = float(np.clip(ones_ratio, 1e-6, 1.0))
+        # Dokładny test dwumianowy (Exact Binomial Test)
+        if HAS_SCIPY:
+            p_exact = float(binomtest(k=observed_hits, n=total_trials, p=expected_prob, alternative='greater').pvalue)
+        else:
+            p_exact = sum(
+                math.comb(total_trials, i) * (expected_prob ** i) * ((1.0 - expected_prob) ** (total_trials - i))
+                for i in range(observed_hits, total_trials + 1)
+            )
+
+        # Klasyczny Z-score dla celów porównawczych
+        expected_hits = total_trials * expected_prob
+        std_dev = np.sqrt(total_trials * expected_prob * (1.0 - expected_prob))
+        z_score = float((observed_hits - expected_hits) / std_dev) if std_dev > 0 else 0.0
+
+        # Współczynnik istnienia d oraz napięcie ontologiczne T(d) = -k ln(d)
+        raw_ratio = observed_hits / total_trials
+        d_coeff = float(np.clip(0.5 + 0.5 * ((raw_ratio - expected_prob) / (1.0 - expected_prob)), 1e-6, 1.0))
         ontological_tension = float(-self.k_const * np.log(d_coeff))
-        evolution_locked = bool(d_coeff > 0.5)
 
         return {
+            "trials_n": total_trials,
+            "observed_hits_k": observed_hits,
+            "expected_hits": round(expected_hits, 2),
+            "z_score": round(z_score, 4),
+            "p_value_exact_binomial": f"{p_exact:.3e}",
             "d_coefficient": round(d_coeff, 6),
-            "z_score": round(float(z_score), 4),
             "ontological_tension_T": round(ontological_tension, 6),
-            "axiom_1_gt_0_locked": evolution_locked
+            "axiom_1_gt_0_locked": bool(p_exact < 1e-5 and d_coeff > 0.5)
         }
 
     # 2. SOLVER 3+1D CABM Z PĘTLĄ NOWIKOWA (Zenodo: 23189545)
     def run_cabm_3d_simulation(self, d_coeff, max_iter=15, tau_bulk=1.5):
         dx, dt = 0.5, 0.08
-        m_eff = self.omega_bulk  # Masa efektywna z częstotliwości bulk
+        m_eff = self.omega_bulk
         lam = 0.4
 
-        # Inicjalizacja 3D impulsem Obserwatora skalowanym przez napięcie T(d)
         grid = np.linspace(-3, 3, self.N)
         X, Y, Z = np.meshgrid(grid, grid, grid, indexing='ij')
         R2 = X**2 + Y**2 + Z**2
@@ -56,7 +80,6 @@ class AinumpsaUnifiedEngine:
             phi_prev = phi.copy()
             J_adv = np.zeros_like(phi)
 
-            # Całka z przyszłości (zaawansowana funkcja Greena Nowikowa)
             for j in range(self.nt):
                 dt_fut = (np.arange(j, self.nt) - j) * dt
                 weights = np.exp(-dt_fut / tau_bulk)[:, None, None, None]
@@ -66,7 +89,6 @@ class AinumpsaUnifiedEngine:
             phi_next[0] = phi[0]
             phi_next[1] = phi[1]
 
-            # Ewolucja falowa 3+1D z 6-punktowym laplasjanem 3D
             for j in range(1, self.nt - 1):
                 p = phi_next[j]
                 laplacian = (
@@ -79,7 +101,7 @@ class AinumpsaUnifiedEngine:
                 phi_next[j + 1] = 2.0 * p - phi_next[j - 1] + (dt ** 2) * rhs
 
             final_residual = float(np.max(np.abs(phi_next - phi_prev)))
-            phi = 0.7 * phi_next + 0.3 * phi_prev  # Tłumienie relaksacyjne
+            phi = 0.7 * phi_next + 0.3 * phi_prev
 
             if final_residual < 1e-4:
                 converged = True
@@ -89,26 +111,22 @@ class AinumpsaUnifiedEngine:
 
     # 3. ANALIZA FFT I ZDERZENIE Z DANYMI NANOGRAV 15-YR (Zenodo: 19974422 & 23189545)
     def benchmark_against_nanograv(self, phi_field):
-        # Ekstrakcja szeregów czasowych z centrum brany i transformata Fouriera
         center = self.N // 2
         time_series = phi_field[:, center, center, center]
         fft_vals = np.abs(np.fft.rfft(time_series - np.mean(time_series)))
         freqs = np.fft.rfftfreq(self.nt, d=0.08)
 
-        # Pominięcie składowej stałej (f=0) i dopasowanie nachylenia widma mocy S(f)
         valid = freqs > 0
         log_f = np.log10(freqs[valid])
         log_s = np.log10(fft_vals[valid]**2 + 1e-12)
         measured_slope, _ = np.polyfit(log_f, log_s, 1)
 
-        # Zderzenie analityczne z obserwacjami NANOGrav 15-yr (f_ref = 31.7 nHz)
         f_obs = np.array([2.0, 31.7, 100.0])
         h_nanograv = np.array([6.27, 1.00, 0.465])
         f_ref = 31.7
 
-        # Model hybrydowy CABM: nachylenie -1/3 + wzmocnienie rezonansowe omega_bulk na niskich f
         resonance_boost = 1.0 + 1.52 * np.exp(-f_obs / 8.0)
-        resonance_boost /= (1.0 + 1.52 * np.exp(-f_ref / 8.0))  # Normalizacja do 1.0 przy 31.7 nHz
+        resonance_boost /= (1.0 + 1.52 * np.exp(-f_ref / 8.0))
         h_cabm_hybrid = ((f_obs / f_ref) ** (-1/3)) * resonance_boost
 
         chi_sq = float(np.sum(((h_cabm_hybrid - h_nanograv) / (0.15 * h_nanograv)) ** 2))
@@ -149,6 +167,7 @@ class AinumpsaUnifiedEngine:
 
         print(json.dumps(report, indent=2, ensure_ascii=False))
         return report
+
 
 if __name__ == "__main__":
     engine = AinumpsaUnifiedEngine()
