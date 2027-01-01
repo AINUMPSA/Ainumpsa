@@ -1,0 +1,57 @@
+{
+  "timestamp": "2027-01-01T22:59:31.019694+00:00",
+  "input_file": "planetary_matrix.json",
+  "seed": 2024927185,
+  "system_entropy": 4.3444,
+  "proposals": [
+    {
+      "style_id": "sovereign_impasse_expressive",
+      "style_name": "Sovereign Impasso – Ekspresyjny",
+      "angle_deg": 44.5,
+      "radius": 0.492,
+      "type": "resonance",
+      "collision_strength": 0.656,
+      "ontological_tension": 0.6022,
+      "existence_d": 0.5476,
+      "anomaly_density": 0.6241,
+      "layer": 3,
+      "layer_label": "Strumień Woli",
+      "resonance_value": 0.75,
+      "color_hex": "#FFD700",
+      "source": "planetary_matrix.json"
+    },
+    {
+      "style_id": "sovereign_impasse_dark",
+      "style_name": "Sovereign Impasso – Ciemny / Dualistyczny",
+      "angle_deg": 224.5,
+      "radius": 0.562,
+      "type": "resonance",
+      "collision_strength": 0.656,
+      "ontological_tension": 0.6022,
+      "existence_d": 0.5476,
+      "anomaly_density": 0.6241,
+      "layer": 3,
+      "layer_label": "Strumień Woli",
+      "resonance_value": 0.75,
+      "color_hex": "#FFD700",
+      "source": "planetary_matrix.json"
+    },
+    {
+      "style_id": "collapse_to_attractor",
+      "style_name": "Kolaps Informacji do Atraktora 1>0",
+      "angle_deg": 359.5,
+      "radius": 0.062,
+      "type": "collapse",
+      "collision_strength": 0.656,
+      "ontological_tension": 0.6022,
+      "existence_d": 0.5476,
+      "anomaly_density": 0.6241,
+      "layer": 1,
+      "layer_label": "Rdzeń Intencji",
+      "resonance_value": 0.95,
+      "color_hex": "#FF8C00",
+      "source": "planetary_matrix.json"
+    }
+  ],
+  "status": "ok"
+}
