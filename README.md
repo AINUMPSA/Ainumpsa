@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25868291)
+
 # AINUMPSA: The Reality Tokenizer (Protocol v1.0)
 
 > **Live Implementation:** [ENTER THE CUBE — ROOM_[1:1:2]](https://ainumpsa.github.io/Ainumpsa/vr_cube.html?v=6)
