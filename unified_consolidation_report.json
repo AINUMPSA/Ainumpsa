@@ -1,0 +1,43 @@
+{
+  "protocol": "AINUMPSA_UNIFIED_ENGINE_v0.3",
+  "timestamp_utc": "2027-01-01T11:38:25.272339+00:00",
+  "room_node": "ROOM_[1:1:2]",
+  "resonance_anchor_Hz": 528,
+  "observer_layer": {
+    "trials_n": 100,
+    "observed_hits_k": 34,
+    "expected_hits": 5.74,
+    "z_score": 12.1493,
+    "p_value_exact_binomial": "8.419e-18",
+    "d_coefficient": 0.649905,
+    "ontological_tension_T": 0.43093,
+    "axiom_1_gt_0_locked": true
+  },
+  "novikov_solver_3d": {
+    "grid": "24^3 x 64",
+    "fixed_point_converged": true,
+    "final_residual": 4e-05
+  },
+  "cosmology_benchmark": {
+    "simulated_3d_spectral_slope": -1.9824,
+    "theoretical_cabm_slope": -0.3333,
+    "nanograv_comparison": {
+      "frequencies_nHz": [
+        2.0,
+        31.7,
+        100.0
+      ],
+      "nanograv_observed_hc": [
+        6.27,
+        1.0,
+        0.465
+      ],
+      "cabm_hybrid_hc": [
+        5.331,
+        1.0,
+        0.663
+      ],
+      "reduced_chi_squared": 4.5147
+    }
+  }
+}
