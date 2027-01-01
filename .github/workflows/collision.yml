@@ -50,7 +50,7 @@ jobs:
 
       - name: Run Planetary API Discovery
         run: |
-          if [ -f api_hunter.py ]; then python api_hunter.py || echo "[WARN] Zewnętrzne API kosmiczne chwilowo niedostępne — używam bufora lokalnego"; fi
+          if [ -f api_hunter.py ]; then python api_hunter.py || echo "[WARN] API fallback"; fi
 
       - name: Run Collision Engine
         run: |
